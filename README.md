@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <img src="assets/septian.png" width="100" alt="七耀工房的七晶星笔徽章">
   <h1>七耀工房 · Septian Workshop</h1>
   <p><strong>从利贝尔到卡尔瓦德，在一个窗口里找回你的冒险。</strong></p>
@@ -36,6 +36,10 @@
 | 补齐背包用品 | **物品资源** 搜索名称或编号，核对数量后批量补给 |
 | 看清改了哪些数据 | **存档管理** 备份、对比、导入导出，写入前核对变更范围 |
 | 边玩边查 | **内存修改** 选择作品，游戏读档后连接。按 <kbd>Ctrl</kbd> + <kbd>K</kbd> 查找功能，按 <kbd>F1</kbd> 查看快捷键 |
+
+![创之轨迹存档编辑页，左侧选择功能，中间浏览角色图鉴，右侧编辑黎恩的等级、经验与战斗资源](assets/editor.jpg)
+
+<p align="center"><sub>《创之轨迹》存档编辑 · 选中角色后，可在右侧调整等级、经验、HP、EP 和 CP（演示存档）</sub></p>
 
 ![黎之轨迹物品图鉴，未连接时也可以浏览物品和效果](assets/bag.jpg)
 
